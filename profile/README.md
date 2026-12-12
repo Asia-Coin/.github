@@ -13,7 +13,9 @@ ASIA is an ERC-20 token on Ethereum, used for discounts and payment across [Asia
 
 - **[ASIA Perps](https://asiax.live)**: routes perpetual futures orders to the lowest-cost venue across Hyperliquid, Lighter, Aster, Orderly, GMX, Ostium and Pacifica. Non-custodial.
 - **[UNSTOPPABLE](https://swap.asiax.live)**: non-custodial cross-chain swap comparison (THORChain, Maya, atomic swaps, instant exchanges). Holders of 1,000+ ASIA pay a reduced swap fee.
-- **[Fundex Trading](https://fundex.trading)**: prop-trading evaluations. Accepts ASIA as payment with an extra 10% discount.
+- **[Fundex Trading](https://fundex.trading)**: crypto prop-trading evaluations on 180+ markets, including forex. Accepts ASIA as payment with an extra 10% discount.
+- **Fundex weekly competition**: on top of the free-evaluation prize, the top 3 each week get an ASIA bonus (100 / 50 / 25 ASIA), sent by AsiaX to the winner's sign-in wallet within 7 days. ASIA is a utility token, not an investment.
+- **[White-label](https://asiax.live/white-label)**: businesses can launch ASIA Perps, UNSTOPPABLE or Fundex under their own brand, hosted or as a source license. Fees paid in ASIA get 10% off.
 
 ## Repositories
 
